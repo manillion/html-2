@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Сайтик обо мне и моих интересах.">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>сайтик</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Перейти к основному содержанию</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">к.</span>
+      <span>Страничка Кристины</span>
+    </a>
+    <nav aria-label="Главное меню">
+      <ul class="menu__list">
+        <li><a class="menu__link menu__link--current" aria-current="page" href="#about">Обо мне</a></li>
+        <li><a class="menu__link" href="#interests">Интересы</a></li>
+        <li><a class="menu__link" href="#routine">Расписание</a></li>
+        <li><a class="menu__link" href="#signup">Связь</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero__text">
+        <p class="eyebrow">Привет!</p>
+        <h1 id="page-title">Я Кристиня :)</h1>
+        <p class="hero__intro">Однажды в 11 лет я посмотрела видео Ивангая "50 фактов обо мне" и всегда мечтала снять такое видео. Видео я так и не сняла, но вот сайт.</p>
+      </div>
+      <figure class="hero__image">
+        <img src="https://images.unsplash.com/photo-1769794371007-9bf419217727?auto=format&fit=crop&w=1000&q=82"
+             alt="Открытая тетрадь с рукописными заметками на столе" width="1000" height="720" fetchpriority="high">
+        <figcaption>Лингвистика в ниту мисис не пощадила меня</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-heading">
+        <p class="eyebrow">1 / Про меня</p>
+        <h2>Обо мне</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="lead">Нуу, я люблю музыку, фильмы и животных. 4 года я учу китайский и каждый день думаю бросить, но никогда этого не делаю. У нас абъюзивные отношения.</p>
+          <p>Мой любимый цвет — синий. Как стены в неврологическом отделении детской больницы №4 г. Благовещенска.</p>
+          <p>В свободное время я мечтаю перестать быть безработной. Ниже перечислила что мне нрав!!!</p>
+        </div>
+        <aside class="fact-card" aria-label="Коротко обо мне">
+          <h3>Пара фактов</h3>
+          <dl>
+            <div><dt>День рождения</dt><dd>20 февраля</dd></div>
+            <div><dt>Знак зодиака</dt><dd>Рыбы</dd></div>
+            <div><dt>Любимый цвет</dt><dd>Синий</dd></div>
+            <div><dt>Изучаю</dt><dd>Китайский</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="interests" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">2 / Свободное время</p>
+        <h2>Что мне нравится</h2>
+        <p class="section-description">У меня зависимость от:</p>
+      </div>
+
+      <div class="interest-grid">
+        <article class="interest-card">
+          <figure class="interest-card__image">
+            <img src="https://images.unsplash.com/photo-1794311216801-bad0a7f21ec5?auto=format&fit=crop&w=1000&q=82"
+                 alt="Рука ставит виниловую пластинку на проигрыватель" width="1000" height="700" loading="lazy">
+            <figcaption>Музыка</figcaption>
+          </figure>
+          <div class="interest-card__body">
+            <h3>Музыки</h3>
+            <p>Чаще всего слушаю Nirvana, Hole и Paramore. Их песни помогают не слушать свои мысли.</p>
+          </div>
+        </article>
+
+        <article class="interest-card">
+          <figure class="interest-card__image">
+            <img src="https://i.pinimg.com/1200x/b7/09/6c/b7096c6a2bd3589357f18adaf24b4efd.jpg?auto=format&fit=crop&w=1000&q=82"
+                 alt="Старая киноплёнка проходит через проектор" width="1000" height="700" loading="lazy">
+            <figcaption>Кино</figcaption>
+          </figure>
+          <div class="interest-card__body">
+            <h3>Фильмов</h3>
+            <p>Мои любимки: «Вечное сияние чистого разума» и «Трудности перевода». Часто их смотрю и плачу.</p>
+          </div>
+        </article>
+
+        <article class="interest-card">
+          <figure class="interest-card__image">
+            <img src="https://i.pinimg.com/736x/df/15/bf/df15bff5fcff89e0626af2fcf3b83819.jpg?auto=format&fit=crop&w=1000&q=82"
+                 alt="Несколько книг и очки на прикроватной тумбе" width="1000" height="700" loading="lazy">
+            <figcaption>Книги</figcaption>
+          </figure>
+          <div class="interest-card__body">
+            <h3>Книг</h3>
+            <p>Мои любимые книги: «Под стеклянным колпаком», «Охота на овец» и «Унесённые ветром». Никому не советую.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section quote-section" aria-label="Любимая цитата">
+      <p class="eyebrow">OMG its literally me!</p>
+      <blockquote>
+        <p>“Live somewhere in between of what I've meant to be”</p>
+        <cite>Babes in Toyland — «Ariel»</cite>
+      </blockquote>
+    </section>
+
+    <section class="section details-grid">
+      <div>
+        <div class="section-heading">
+          <p class="eyebrow">3 / Ещё немного</p>
+          <h2>Фактики</h2>
+        </div>
+        <ul class="simple-list">
+          <li>Животных люблю вообще, но кошек больше всего.</li>
+          <li>Боюсь насекомых.</li>
+          <li>И высоты.</li>
+        </ul>
+      </div>
+      <figure class="details-image">
+        <img src="https://images.unsplash.com/photo-1762781095137-8a0285d089c9?auto=format&fit=crop&w=1000&q=82"
+             alt="Полосатая кошка свернулась клубочком на кровати" width="1000" height="900" loading="lazy">
+        <figcaption>Еще моя семья помогает приютам: мы часто отвозим корм, а если нет возможности - пытаемся помочь деньгами.</figcaption>
+      </figure>
+    </section>
+
+    <section id="routine" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">4 / Учёба</p>
+        <h2>Расписание пар</h2>
+        <p class="section-description">Школа школа школа лала.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>Моё расписание</caption>
+          <thead>
+            <tr><th scope="col">День</th><th scope="col">Время</th><th scope="col">Формат</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Понедельник</th><td>16:00–21:00</td><td><span class="tag">Онлайн</span></td></tr>
+            <tr><th scope="row">Вторник</th><td>16:00–19:00</td><td><span class="tag tag--blue">Очно</span></td></tr>
+            <tr><th scope="row">Среда</th><td>16:00–19:00</td><td><span class="tag tag--blue">Очно</span></td></tr>
+            <tr><th scope="row">Пятница</th><td>16:00–21:00</td><td><span class="tag tag--blue">Очно</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">5 / Коротко</p>
+        <h2>Частые вопросы</h2>
+      </div>
+      <details name="faq" open>
+        <summary>Кошки или собаки?</summary>
+        <p>Тяжело.</p>
+      </details>
+      <details name="faq">
+        <summary>Что обычно слушаешь?</summary>
+        <p>Сейчас чаще всего группу Nirvana. Курт Кобейн мое тотемное животное.</p>
+      </details>
+      <details name="faq">
+        <summary>Какой фильм посоветуешь?</summary>
+        <p>«Боже помоги девушке».</p>
+      </details>
+    </section>
+
+    <section id="signup" class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">6 / связь</p>
+        <h2 id="contact-title">Можно написать</h2>
+        <p>Писать только комплименты и добрые слова или бан и минус поряда.</p>
+        <p class="contact-note">Я увижу каждое ваше сообщение, пишите милые вещи!</p>
+      </div>
+      <form class="contact-form" action="#signup" method="get">
+        <p>
+          <label for="name">Как тебя зовут?</label>
+          <input type="text" id="name" name="name" autocomplete="name" placeholder="Имя" required>
+        </p>
+        <p>
+          <label for="email">Электронная почта</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+        </p>
+        <p>
+          <label for="topic">О чём хочешь написать?</label>
+          <select id="topic" name="topic">
+            <option value="question">Вопрос</option>
+            <option value="music">Музыка</option>
+            <option value="other">Другое</option>
+          </select>
+        </p>
+        <p>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="4" maxlength="500" placeholder="Пара слов..."></textarea>
+        </p>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>кристиня · 50 фактов обо мне · 2026</p>
+    <a href="#top" class="footer-top">Наверх ↑</a>
+  </footer>
+
+  <a href="#top" class="to-top" aria-label="Вернуться к началу страницы">↑</a>
+</body>
+</html>
